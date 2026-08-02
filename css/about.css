@@ -1,0 +1,164 @@
+.about-section {
+    padding: 120px 10%;
+    background-color: #fff;
+    overflow: visible;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+/* Bagian Gambar */
+.about-images {
+    flex: 1;
+    position: relative;
+}
+
+.img-main {
+    width: 90%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.circle-img-wrapper {
+    position: absolute;
+    bottom: -60px;
+    right: -10px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: #D4A5A0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.img-circle {
+    width: 85%;
+    height: 85%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center
+}
+/* Bagian Konten Teks */
+.about-content {
+    flex: 1;
+}
+
+.about-tag {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #2C1B18;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #2C1B18;
+    margin-bottom: 30px;
+}
+
+.about-description p {
+    color: #777;
+    margin-bottom: 20px;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.about-footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sig-img {
+    width: 120px;
+    height: 50px;
+    object-fit: contain;
+    opacity: 0.8;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.signature-box h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #2C1B18;
+}
+
+.btn-discover {
+    background-color: #2C1B18;
+    color: white;
+    border: none;
+    padding: 20px 45px;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-discover:hover {
+    background-color: #4a332e;
+    transform: translateY(-3px);
+}
+.sig-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 28px;
+    color: #2C1B18;
+    margin-bottom: 4px;
+}
+
+.signature-box h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #2C1B18;
+    margin-top: 0;
+}
+/* Gaya Tombol Discover More */
+.btn-discover {
+    background-color: #2C1B18; /* Cokelat tua pekat */
+    color: #fff;
+    border: none;
+    padding: 18px 40px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.4s all;
+}
+
+.btn-discover:hover {
+    background-color: #4a332e;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Gaya Tanda Tangan Vincent Smith */
+.sig-text {
+    font-family: 'Dancing Script', cursive; /* Font tulisan tangan */
+    font-size: 32px;
+    color: #2C1B18;
+    margin: 0;
+    line-height: 1;
+}
+
+.signature-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

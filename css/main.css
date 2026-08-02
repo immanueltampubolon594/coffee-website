@@ -1,0 +1,68 @@
+/* ============================================================
+   IMPORT SEMUA CSS PER BAGIAN (MODULAR)
+   ============================================================ */
+@import url('navbar.css');
+@import url('hero.css');
+@import url('features.css');
+@import url('about.css');       /* <--- BARIS INI WAJIB ADA */
+@import url('specialties.css');
+@import url('footer.css');
+@import url('location.css');
+
+/* ============================================================
+   GLOBAL RESET & BASE STYLES
+   ============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FDF8F1; 
+    color: #2C1B18;
+    line-height: 1.6;
+    overflow-x: hidden; 
+    /* Pastikan overflow-y tidak hidden agar bisa scroll */
+    overflow-y: auto; 
+}
+
+/* Tipografi Global */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Bagian section jangan dibuat overflow hidden total 
+   agar gambar kopi yang "keluar jalur" di About Us tidak terpotong */
+section {
+    width: 100%;
+    position: relative;
+}
+
+/* Efek Hover Global untuk Tombol */
+button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}

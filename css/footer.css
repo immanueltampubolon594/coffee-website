@@ -1,0 +1,99 @@
+.footer-section {
+    background-color: #FDF8F1; /* Warna krem sesuai gambar */
+    padding: 80px 10%;
+    border-top: 1px solid #eee;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Kiri: Testimonial */
+.testimonial-box {
+    flex: 1;
+}
+
+.stars {
+    color: #D4A373; /* Warna emas/cokelat */
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.testimonial-text {
+    font-size: 24px;
+    font-style: italic;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.author-info h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.author-info span {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Kanan: Instagram Grid */
+.insta-gallery {
+    flex: 1;
+}
+
+.insta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+    gap: 15px;
+}
+
+.insta-item {
+    position: relative;
+    border-radius: 15px; /* Lengkungan sesuai gambar */
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+}
+
+.insta-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.insta-item i {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.insta-item:hover img {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    text-align: center;
+    border-top: 1px solid #e0d5c8;
+    padding-top: 30px;
+    font-size: 12px;
+    color: #999;
+}
+
+/* Responsif Mobile */
+@media (max-width: 992px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .testimonial-text { margin: 0 auto 30px auto; }
+}

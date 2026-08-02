@@ -1,0 +1,93 @@
+.gallery-section {
+    /* Saya ubah dari 10% menjadi 5% agar lebih ke kiri */
+    padding: 80px 0 80px 5%; 
+    background-color: #1d1412;
+    overflow: hidden;
+}
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Sesuaikan padding kanan agar seimbang */
+    padding-right: 5%; 
+    margin-bottom: 40px;
+}
+
+.gallery-header h2 {
+    color: #fdf8f1;
+    font-size: 36px;
+    margin: 0; /* Menghilangkan margin bawaan */
+}
+
+/* Tombol Navigasi */
+.gallery-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.gallery-nav button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid #D4A373;
+    background: transparent;
+    color: #D4A373;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-nav button:hover {
+    background: #D4A373;
+    color: #fff;
+}
+
+/* Kontainer Gambar */
+.gallery-wrapper {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none; 
+}
+
+.gallery-wrapper::-webkit-scrollbar {
+    display: none; 
+}
+
+.gallery-container {
+    display: flex;
+    gap: 20px;
+    /* Pastikan tidak ada padding tambahan di kiri agar menempel sesuai padding section */
+    padding-left: 0; 
+    padding-right: 5%;
+}
+
+.gallery-item {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    flex-shrink: 0; 
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive untuk HP */
+@media (max-width: 768px) {
+    .gallery-section {
+        padding-left: 20px;
+    }
+    .gallery-item {
+        width: 280px;
+        height: 380px;
+    }
+    .gallery-header h2 {
+        font-size: 28px;
+    }
+}

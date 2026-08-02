@@ -1,0 +1,41 @@
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('../images/Background laki.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    max-width: 500px;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Tombol Explore Menu agar berwarna Cokelat */
+.btn-explore {
+    background-color: #D4A373; /* Warna cokelat sesuai pinterest */
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-explore:hover {
+    background-color: #bc8a5f;
+    transform: translateY(-3px);
+}

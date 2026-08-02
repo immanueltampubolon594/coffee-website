@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Shop - UNTHOPEDINE</title>
+    
+    <!-- Link CSS (Urutan rapi) -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/location.css"> <!-- Tambahkan ini jika belum ada -->
+    <link rel="stylesheet" href="css/qris.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div id="app">
+        <div id="nav-target"></div>
+        <div id="hero-target"></div>
+        <div id="features-target"></div>
+        <div id="about-target"></div>
+        <div id="gallery-target"></div>
+        <div id="menu-target"></div>
+        <div id="location-target"></div> <!-- Lokasi di atas footer -->
+        <div id="footer-target"></div>   <!-- Footer berisi Testimonial & Insta -->
+    </div>
+
+    <!-- 1. Panggil SEMUA file Data JS dulu -->
+    <script src="js/nav-data.js"></script>
+    <script src="js/hero-data.js"></script>
+    <script src="js/features-data.js"></script>
+    <script src="js/about-data.js"></script>
+    <script src="js/gallery-data.js"></script>
+    <script src="js/menu-data.js"></script>
+    <script src="js/location-data.js"></script>
+    <script src="js/footer-data.js"></script>
+    <script src="js/qris.js"></script> <!-- Jika qris berisi logika, taruh di bawah -->
+
+    <!-- 2. Baru masukkan datanya ke dalam Target -->
+    <script>
+        document.getElementById('nav-target').innerHTML = navbarHTML;
+        document.getElementById('hero-target').innerHTML = heroHTML;
+        document.getElementById('features-target').innerHTML = featuresHTML;
+        document.getElementById('about-target').innerHTML = aboutHTML;
+        document.getElementById('gallery-target').innerHTML = galleryHTML;
+        document.getElementById('menu-target').innerHTML = menuHTML;
+        document.getElementById('location-target').innerHTML = locationHTML;
+        document.getElementById('footer-target').innerHTML = footerHTML;
+    </script>
+
+    <!-- 3. Terakhir script interaksi scroll -->
+    <script src="js/script.js"></script>
+</body>
+</html>
